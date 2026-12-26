@@ -7,7 +7,7 @@
          Kept light in both system modes — projected in class and printed. -->
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
-    <title>인생네컷 카메라</title>
+    <title>추억네컷 카메라</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
@@ -282,7 +282,7 @@
       <div class="header-inner">
         <span class="pudding" aria-hidden="true">🍮</span>
         <div>
-          <h1 class="display">인생네컷</h1>
+          <h1 class="display">추억네컷</h1>
           <p>우리 반 사진관</p>
         </div>
         <div class="spacer"></div>
@@ -416,7 +416,7 @@
       <!-- ===== 완성 ===== -->
       <section class="done" id="screen-done" hidden>
         <h2 class="display">🎉 완성!</h2>
-        <img id="final-img" alt="완성한 인생네컷" />
+        <img id="final-img" alt="완성한 추억네컷" />
         <p class="save-hint" id="save-hint">저장 버튼을 누르면 이 기기에 파일로 저장돼요.</p>
         <button type="button" class="big-btn next-pulse display" id="save-next-btn">💾 저장하고 처음으로 →</button>
         <div class="row-btns">
@@ -495,7 +495,7 @@
         stickers: [],
         selectedId: null,
         finalUrl: null,
-        finalFilename: "인생네컷.jpg",
+        finalFilename: "추억네컷.jpg",
         cameras: []
       };
       var stickerSeq = 1;
@@ -637,7 +637,7 @@
           ctx.textAlign = "center";
           ctx.fillStyle = th.ink;
           ctx.font = '54px Jua, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
-          ctx.fillText("우리 반 인생네컷", STRIP_W / 2, textTop + 78);
+          ctx.fillText("우리 반 추억네컷", STRIP_W / 2, textTop + 78);
           ctx.fillStyle = th.sub;
           ctx.font = '34px Jua, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
           ctx.fillText(todayLabel(), STRIP_W / 2, textTop + 138);
@@ -1138,7 +1138,7 @@
           '<p class="cap-date display"></p>' +
           '<span class="cap-icon right" aria-hidden="true"></span>';
         caption.children[0].textContent = th.icon;
-        caption.children[1].textContent = "우리 반 인생네컷";
+        caption.children[1].textContent = "우리 반 추억네컷";
         caption.children[1].style.color = th.ink;
         caption.children[2].textContent = todayLabel();
         caption.children[2].style.color = th.sub;
@@ -1404,7 +1404,7 @@
       function stripFilename(time) {
         var d = new Date(time);
         function pad(n) { return String(n).padStart(2, "0"); }
-        return "인생네컷_" + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) +
+        return "추억네컷_" + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) +
           "_" + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds()) + ".jpg";
       }
       function downloadUrl(url, filename) {
